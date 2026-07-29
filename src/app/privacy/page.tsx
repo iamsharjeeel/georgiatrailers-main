@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { formatAddress, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for Georgia Trailer Outlet, LLC — how we collect, use, and protect your information, including SMS opt-in data.",
+    "Privacy Policy for Georgia Trailer Outlet LLC — how we collect, use, and protect your information, including SMS opt-in data.",
 };
 
 export default function PrivacyPage() {
@@ -12,32 +14,31 @@ export default function PrivacyPage() {
       <article className="legal-prose mx-auto max-w-prose px-4 sm:px-6">
         <h1>Privacy Policy</h1>
         <p>
-          <strong>Effective Date: July 17, 2026</strong>
+          <strong>Effective Date: July 29, 2026</strong>
         </p>
         <p>
-          Georgia Trailer Outlet, LLC (&quot;we,&quot; &quot;us,&quot; or
-          &quot;our&quot;) operates georgiatraileroutlet.com and is committed to
-          protecting your privacy. This Privacy Policy explains how we collect,
-          use, disclose, and safeguard your information when you visit our
-          website or use our services.
+          {site.legalName} (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;),
+          doing business as {site.tradeName}, operates {site.domain} and is
+          committed to protecting your privacy. This Privacy Policy explains how
+          we collect, use, disclose, and safeguard your information when you
+          visit our website or use our services.
         </p>
 
-        <h2>Information We Collect</h2>
+        <h2>What Information Is Collected</h2>
         <p>
           <strong>Information you provide directly:</strong> When you fill out
-          our contact form, request information, or communicate with us, we may
-          collect your name, email address, phone number, and any message
-          content you submit.
+          our contact form, request information, opt in to SMS, or communicate
+          with us, we may collect your name, email address, phone number, and
+          any message content you submit.
         </p>
         <p>
           <strong>Information collected automatically:</strong> When you visit
           our website, we may automatically collect certain information about
           your device, including your IP address, browser type, operating
-          system, referring URLs, and pages visited. This information is
-          collected through cookies and similar technologies.
+          system, referring URLs, and pages visited.
         </p>
 
-        <h2>How We Use Your Information</h2>
+        <h2>How User Data Is Used</h2>
         <p>We use the information we collect to:</p>
         <ul>
           <li>Respond to your inquiries and provide customer support</li>
@@ -54,12 +55,20 @@ export default function PrivacyPage() {
           <li>Comply with legal obligations</li>
         </ul>
 
-        <h2>SMS/Text Messaging Privacy</h2>
+        <h2>SMS Opt-In Details</h2>
         <p>
-          If you opt in to receive text messages from Georgia Trailer Outlet,
-          LLC, we collect and use your mobile phone number solely to deliver the
-          messages you have consented to receive.
+          If you opt in to receive text messages from {site.legalName}, we
+          collect and use your mobile phone number solely to deliver the
+          messages you have consented to receive. You may opt in separately to
+          marketing messages and/or transactional messages (account, order and
+          delivery updates, and appointment reminders). Message frequency
+          varies. Message and data rates may apply. Reply STOP to opt out at any
+          time. Reply HELP for help. Consent is not a condition of any purchase.
+          Additional details are in our{" "}
+          <Link href="/sms-terms">SMS Terms &amp; Conditions</Link>.
         </p>
+
+        <h2>Mobile Information Sharing Statement</h2>
         <p>
           <strong>
             No mobile information will be shared with third parties or
@@ -71,6 +80,15 @@ export default function PrivacyPage() {
         <p>
           Text messaging opt-in data and consent will not be sold, rented, or
           shared with any third party.
+        </p>
+
+        <h2>Cookie &amp; Tracking Practices</h2>
+        <p>
+          We may use cookies, pixels, and similar tracking technologies to
+          operate the site, remember preferences, understand traffic patterns,
+          and improve performance. You can control cookies through your browser
+          settings. Disabling cookies may limit some site features. We do not
+          use cookies to share SMS opt-in data or consent with third parties.
         </p>
 
         <h2>Sharing of Information</h2>
@@ -103,18 +121,22 @@ export default function PrivacyPage() {
           retention period is required by law.
         </p>
 
-        <h2>Data Security</h2>
+        <h2>Data Security and Handling</h2>
         <p>
           We implement reasonable administrative, technical, and physical
-          safeguards to protect your personal information. However, no method of
-          transmission over the Internet is 100% secure.
+          safeguards to protect your personal information against unauthorized
+          access, loss, misuse, or alteration. However, no method of
+          transmission over the Internet or electronic storage is 100% secure.
+          We handle personal data only for the purposes described in this
+          policy.
         </p>
 
-        <h2>Your Rights</h2>
+        <h2>User Rights</h2>
         <p>
-          Depending on your location, you may have rights to access, correct, or
-          delete your personal information. To exercise these rights, contact us
-          using the information below.
+          Depending on your location, you may have rights to access, correct,
+          delete, or restrict processing of your personal information, and to
+          withdraw consent where processing is based on consent. To exercise
+          these rights, contact us using the information below.
         </p>
 
         <h2>Opting Out</h2>
@@ -131,8 +153,8 @@ export default function PrivacyPage() {
 
         <h2>Children&apos;s Privacy</h2>
         <p>
-          Our services are not directed to individuals under 13, and we do not
-          knowingly collect personal information from children under 13.
+          Our services are not directed to individuals under 18, and we do not
+          knowingly collect personal information from anyone under 18.
         </p>
 
         <h2>Changes to This Policy</h2>
@@ -143,13 +165,13 @@ export default function PrivacyPage() {
 
         <h2>Contact Us</h2>
         <p>
-          Georgia Trailer Outlet, LLC
+          {site.legalName}
           <br />
-          45 Carson Loop Rd NW, Cartersville, GA 30121-4429
+          {formatAddress()}
           <br />
-          Phone: (770) 608-6882
+          Phone: {site.phone}
           <br />
-          Email: admin@georgiatraileroutlet.com
+          Email: {site.email}
         </p>
       </article>
     </div>

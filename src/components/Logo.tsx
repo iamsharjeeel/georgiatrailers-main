@@ -14,11 +14,11 @@ export default function Logo({ className = "", priority = false, onClick }: Logo
       href="/"
       className={`inline-flex items-center ${className}`}
       onClick={onClick}
-      aria-label="Georgia Trailer Outlet home"
+      aria-label={`${site.tradeName} home`}
     >
       <Image
         src={site.logoUrl}
-        alt="Georgia Trailer Outlet"
+        alt={site.tradeName}
         width={200}
         height={140}
         priority={priority}

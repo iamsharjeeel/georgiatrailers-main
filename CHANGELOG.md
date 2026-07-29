@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-29
+
+- A2P compliance pass: LLC brand name sitewide; strengthened contact SMS opt-in disclosures; expanded Privacy, Terms, and SMS Terms for failed review checklist items.
+
 ## 2026-07-16
 
 - Replaced broken/wrong category Unsplash images with GTO lot photos; linked category images to `/contact`; added official `gto_logo.png` to header and footer.

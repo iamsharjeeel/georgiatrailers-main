@@ -8,7 +8,7 @@ const categories = [
     description:
       "Heavy-duty equipment trailers built to haul skid steers, mini excavators, and jobsite gear safely across Georgia roads.",
     image: "/images/cat-equipment-blank.png",
-    alt: "equipment trailer on the Georgia Trailer Outlet lot",
+    alt: "equipment trailer on the Georgia Trailer Outlet LLC lot",
   },
   {
     title: "Dump Trailers",
@@ -84,7 +84,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/85 to-brand-black/40" />
         <div className="relative mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-center px-4 py-20 sm:px-6">
           <p className="animate-fade-up font-display text-sm tracking-[0.22em] text-brand-red">
-            Georgia Trailer Outlet
+            {site.tradeName}
           </p>
           <h1 className="animate-fade-up delay-1 mt-4 max-w-3xl font-display text-5xl leading-[0.95] tracking-[0.04em] sm:text-6xl md:text-7xl">
             Hundreds of trailers in stock at{" "}
@@ -174,7 +174,7 @@ export default function HomePage() {
       <section className="bg-brand-soft py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h2 className="font-display max-w-2xl text-4xl tracking-[0.05em] text-brand-black sm:text-5xl">
-            Why Georgia Trailer Outlet
+            Why {site.tradeName}
           </h2>
           <div className="mt-12 grid gap-10 md:grid-cols-3">
             {pillars.map((pillar) => (
@@ -224,7 +224,7 @@ export default function HomePage() {
           <div className="relative aspect-[5/4] overflow-hidden bg-brand-soft">
             <Image
               src="/images/gto-lot.jpg"
-              alt="rows of trailers on the Georgia Trailer Outlet lot"
+              alt="rows of trailers on the Georgia Trailer Outlet LLC lot"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 50vw"

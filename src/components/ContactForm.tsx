@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useState } from "react";
+import { site } from "@/lib/site";
 
 const FORM_ENDPOINT = "https://example.com/form-stub";
 
@@ -64,7 +65,7 @@ export default function ContactForm() {
     } catch {
       setStatus("error");
       setErrorMessage(
-        "Something went wrong. Please call us or email admin@georgiatraileroutlet.com.",
+        `Something went wrong. Please call us or email ${site.email}.`,
       );
     }
   }
@@ -98,6 +99,15 @@ export default function ContactForm() {
       className="space-y-6 rounded-md border border-brand-border bg-brand-soft p-5 sm:p-8"
       noValidate={false}
     >
+      <div>
+        <p className="font-display text-sm tracking-[0.14em] text-brand-red">
+          {site.tradeName}
+        </p>
+        <p className="mt-1 text-sm text-brand-muted">
+          Contact and SMS opt-in form for {site.legalName}.
+        </p>
+      </div>
+
       <div>
         <label
           htmlFor="fullName"
@@ -177,8 +187,13 @@ export default function ContactForm() {
 
       <fieldset className="space-y-4">
         <legend className="font-display mb-1 text-xs tracking-[0.16em] text-brand-black">
-          Text Message Preferences
+          Text Message Preferences (Optional)
         </legend>
+        <p className="text-sm leading-relaxed text-brand-muted">
+          SMS consent is optional and not required to submit this form or make a
+          purchase. Checkboxes below are unchecked by default and are not
+          mandatory.
+        </p>
 
         <label className="flex cursor-pointer gap-3 rounded-md border border-brand-border bg-brand-white p-4">
           <input
@@ -190,10 +205,11 @@ export default function ContactForm() {
             <strong>Marketing Updates:</strong> I consent to receive recurring
             automated promotional and personalized marketing text messages (e.g.
             SMS/MMS) from{" "}
-            <strong>Georgia Trailer Outlet, LLC</strong> at the number provided.
-            Message and data rates may apply. Message frequency varies. Reply
-            STOP to cancel at any time. Reply HELP for help. My consent is not a
-            condition of any purchase.
+            <strong>{site.legalName}</strong> at the mobile number provided.
+            Message type: marketing and promotional. Message frequency varies.
+            Message and data rates may apply. Reply STOP to cancel / opt out at
+            any time. Reply HELP for help. Consent is not a condition of any
+            purchase.
           </span>
         </label>
 
@@ -207,16 +223,17 @@ export default function ContactForm() {
             <strong>Transactional Updates:</strong> I consent to receive
             non-marketing text messages related to my account, order and
             delivery updates, and appointment reminders from{" "}
-            <strong>Georgia Trailer Outlet, LLC</strong>. Message and data rates
-            may apply. Message frequency varies. Reply STOP to cancel at any
-            time. Reply HELP for help. My consent is not a condition of any
-            purchase.
+            <strong>{site.legalName}</strong> at the mobile number provided.
+            Message type: transactional / informational. Message frequency
+            varies. Message and data rates may apply. Reply STOP to cancel /
+            opt out at any time. Reply HELP for help. Consent is not a condition
+            of any purchase.
           </span>
         </label>
       </fieldset>
 
       <p className="text-xs leading-relaxed text-brand-muted">
-        View our{" "}
+        By submitting, you confirm you are 18 years of age or older. View our{" "}
         <Link href="/privacy" className="underline underline-offset-2 hover:text-brand-black">
           Privacy Policy
         </Link>

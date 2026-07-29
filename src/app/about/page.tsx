@@ -6,7 +6,7 @@ import { formatAddress, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Georgia Trailer Outlet in Cartersville, GA — brands we carry, financing, and how we serve the Atlanta and Southeast trailer market.",
+    "Learn about Georgia Trailer Outlet LLC in Cartersville, GA — brands we carry, financing, and how we serve the Atlanta and Southeast trailer market.",
 };
 
 export default function AboutPage() {
@@ -31,7 +31,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-start">
           <div className="space-y-5 text-base leading-relaxed text-brand-muted">
             <p>
-              Georgia Trailer Outlet is a trailer dealership in Cartersville,
+              {site.tradeName} is a trailer dealership in Cartersville,
               Georgia serving contractors, landscapers, farmers, haulers, and
               homeowners who need dependable equipment without the runaround.
               From our lot at {formatAddress()}, customers can walk rows of
@@ -86,7 +86,7 @@ export default function AboutPage() {
               ahead of time.
             </p>
             <p>
-              Georgia Trailer Outlet [VERIFY: founding year / ownership history]
+              {site.tradeName} [VERIFY: founding year / ownership history]
               continues to grow inventory so Southeast customers can find what
               they need in stock. Store hours are Monday through Friday 9:00 AM
               to 5:00 PM, Saturday 9:00 AM to 1:00 PM, and closed Sunday. Call{" "}

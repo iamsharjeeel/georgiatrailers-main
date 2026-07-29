@@ -1,24 +1,23 @@
-# Handover — Georgia Trailer Outlet
+# Handover — Georgia Trailer Outlet LLC
 
-## What changed
+## What changed (2026-07-29)
 
-- Built Next.js App Router + Tailwind marketing site for A2P 10DLC SMS verification.
-- Six routes: `/`, `/about`, `/contact`, `/privacy`, `/terms`, `/sms-terms`.
-- Shared header/footer; footer includes all three legal links on every page.
-- Contact form with separate marketing + transactional SMS consent checkboxes (unchecked by default), optional phone with consent-gated validation, success confirmation state.
-- Legal pages use verbatim policy text with bolded no-sharing clauses.
+- Renamed brand display to **Georgia Trailer Outlet LLC** everywhere (`site.tradeName`); legal entity remains **Georgia Trailer Outlet, LLC**.
+- Contact form: business name shown above fields; optional SMS checkboxes clarified as non-mandatory; message type, frequency, rates, STOP/HELP, privacy/terms/SMS links, 18+.
+- Privacy Policy: explicit headings for collection, use, SMS opt-in, mobile sharing, cookies/tracking, security/handling, user rights.
+- Terms of Service: age 18+, SMS use cases, frequency, message & data rates, opt-out, support contact, carrier liability, Privacy Policy link.
+- SMS Terms: aligned with same disclosures + 18+.
 
 ## Why
 
-Carrier reviewers need a live, legitimate business site with compliant SMS consent collection before approving messaging campaigns.
+Compliance review failed opt-in form, privacy, and terms checks; business name needed LLC on all surfaces.
 
 ## Files touched
 
-- `src/app/**` — pages, layout, globals
-- `src/components/Header.tsx`, `Footer.tsx`, `Logo.tsx`, `ContactForm.tsx`
-- `src/lib/site.ts` — shared business constants
-- `public/images/` — GTO logo + category/lot photos from georgiatraileroutlet.com
-- `next.config.ts` — remote image patterns
+- `src/lib/site.ts`
+- `src/components/ContactForm.tsx`, `Logo.tsx`
+- `src/app/layout.tsx`, `page.tsx`, `about/page.tsx`, `contact/page.tsx`
+- `src/app/privacy/page.tsx`, `terms/page.tsx`, `sms-terms/page.tsx`
 - `README.md`, `HANDOVER.md`, `CHANGELOG.md`
 
 ## Pending
@@ -26,5 +25,4 @@ Carrier reviewers need a live, legitimate business site with compliant SMS conse
 - Replace `FORM_ENDPOINT` in `src/components/ContactForm.tsx` with production webhook URL.
 - [VERIFY] founding year / ownership history on About page.
 - Point `georgiatraileroutlet.com` DNS to Vercel after deploy.
-- Optional: swap Unsplash photos for real lot photography.
-- Merge PR into `main` (or set Vercel Production Branch to the feature branch) — `main` currently only has README, so framework auto-detect fails until Next.js files are on the branch Vercel scans.
+- Re-run compliance review on the live/preview URL after merge/deploy.
