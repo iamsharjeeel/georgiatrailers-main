@@ -18,11 +18,11 @@ const body = Source_Sans_3({
 
 export const metadata: Metadata = {
   title: {
-    default: "Georgia Trailer Outlet | Trailers in Cartersville, GA",
-    template: "%s | Georgia Trailer Outlet",
+    default: "Georgia Trailer Outlet LLC | Trailers in Cartersville, GA",
+    template: "%s | Georgia Trailer Outlet LLC",
   },
   description:
-    "Georgia Trailer Outlet — hundreds of equipment, dump, flatbed, tilt deck, enclosed, and utility trailers in stock at great prices in Cartersville, GA.",
+    "Georgia Trailer Outlet LLC — hundreds of equipment, dump, flatbed, tilt deck, enclosed, and utility trailers in stock at great prices in Cartersville, GA.",
   metadataBase: new URL("https://georgiatraileroutlet.com"),
 };
 

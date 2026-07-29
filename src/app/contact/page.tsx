@@ -5,7 +5,7 @@ import { formatAddress, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Georgia Trailer Outlet in Cartersville, GA — ask about inventory, financing, or visit the lot.",
+    "Contact Georgia Trailer Outlet LLC in Cartersville, GA — ask about inventory, financing, or visit the lot.",
 };
 
 export default function ContactPage() {
@@ -88,7 +88,7 @@ export default function ContactPage() {
               </h3>
               <div className="mt-3 overflow-hidden rounded-sm border border-brand-border bg-brand-soft">
                 <iframe
-                  title="Map to Georgia Trailer Outlet in Cartersville, GA"
+                  title={`Map to ${site.tradeName} in Cartersville, GA`}
                   src={site.mapEmbedUrl}
                   className="h-64 w-full border-0"
                   loading="lazy"

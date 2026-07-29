@@ -1,6 +1,6 @@
-# Georgia Trailer Outlet
+# Georgia Trailer Outlet LLC
 
-Production marketing site for **Georgia Trailer Outlet, LLC** — built for A2P 10DLC / toll-free SMS campaign verification.
+Production marketing site for **Georgia Trailer Outlet, LLC** (d/b/a Georgia Trailer Outlet LLC) — built for A2P 10DLC / toll-free SMS campaign verification.
 
 Stack: Next.js (App Router) + TypeScript + Tailwind CSS. No CMS, database, or auth.
 
@@ -62,6 +62,9 @@ const FORM_ENDPOINT = "https://example.com/form-stub";
 
 ## SMS consent rules (compliance)
 
+- Business name **Georgia Trailer Outlet LLC** / **Georgia Trailer Outlet, LLC** shown on the opt-in form.
 - Phone is optional unless a consent checkbox is checked.
-- Marketing and transactional consents are separate, unchecked by default, and optional.
-- Full consent copy is visible inline next to each checkbox.
+- Marketing and transactional consents are separate, unchecked by default, and optional (not mandatory).
+- Full consent copy is visible inline: message type, frequency, message & data rates, STOP/HELP opt-out, non-purchase condition.
+- Form links Privacy Policy, Terms of Service, and SMS Terms; 18+ confirmation on submit.
+- Privacy, Terms, and SMS Terms pages cover required A2P disclosures (collection/use, SMS opt-in, cookies, security, user rights, mobile sharing, SMS use cases, carrier liability, support contact).

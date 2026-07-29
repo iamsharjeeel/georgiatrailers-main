@@ -1,5 +1,5 @@
 export const site = {
-  tradeName: "Georgia Trailer Outlet",
+  tradeName: "Georgia Trailer Outlet LLC",
   legalName: "Georgia Trailer Outlet, LLC",
   domain: "georgiatraileroutlet.com",
   phone: "(770) 608-6882",
